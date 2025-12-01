@@ -1,0 +1,17 @@
+.card {
+  max-width: 900px;
+  margin: auto;
+}
+
+.payment-icons i {
+  font-size: 20px;
+  margin-right: 10px;
+  color: #777;
+}
+
+.payment-icons {
+  padding: 10px;
+  background: #f1f1f1;
+  display: inline-block;
+  border-radius: 5px;
+}
